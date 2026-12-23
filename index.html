@@ -3,157 +3,157 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>👑 KING'S BANK - Gold</title>
+<title>👑 KING'S BANK - Premium Gold Banking</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#050505;color:#fff}
-header{background:#000;border-bottom:1px solid #FFD700;padding:16px 5%;display:flex;justify-content:space-between;align-items:center}
-.logo{font-weight:900;font-size:21px;color:#FFD700}.logo span{color:#fff}
-.badge{border:1px solid #FFD700;color:#FFD700;padding:5px 12px;border-radius:20px;font-size:11px;font-weight:bold}
-.wrap{max-width:540px;margin:20px auto;padding:0 5% 30px}
-.card{background:#121212;border:1px solid #262626;padding:20px;border-radius:20px;margin-bottom:14px}
-.goldCard{background:linear-gradient(135deg,#FFF27A,#FFD700,#B8860B);color:#000;padding:22px;border-radius:20px;margin-bottom:14px}
-.balance{font-size:36px;font-weight:900}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#060606;color:#fff;min-height:100vh}
+header{background:#000;border-bottom:1px solid #FFD700;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-weight:900;font-size:21px;color:#FFD700;letter-spacing:1px}.logo span{color:#fff}
+.badge{border:1px solid #FFD700;color:#FFD700;padding:5px 12px;border-radius:20px;font-size:11px;font-weight:bold;letter-spacing:1px}
+.wrap{max-width:520px;margin:20px auto;padding:0 16px 30px}
+.card{background:#121212;border:1px solid #262626;padding:22px;border-radius:20px;margin-bottom:14px}
+.goldCard{background:linear-gradient(135deg,#FFF27A 0%,#FFD700 35%,#D4AF37 65%,#8B6D00 100%);color:#000;padding:22px;border-radius:20px;margin-bottom:14px;position:relative;overflow:hidden;box-shadow:0 15px 35px rgba(255,215,0,.25)}
+.goldCard:after{content:"👑";position:absolute;right:16px;top:8px;font-size:44px;opacity:.3}
+.chip{width:48px;height:34px;background:linear-gradient(135deg,#fff3a3,#c9a100);border-radius:6px;margin:12px 0}
+.balance{font-size:36px;font-weight:900;letter-spacing:1px}
 .small{color:#999;font-size:13px;line-height:1.5}
-.goldCard .small{color:#222;font-weight:700}
-label{font-size:11px;font-weight:800;display:block;margin-top:12px;color:#FFD700}
-input,select{width:100%;padding:14px;margin:6px 0 10px;border-radius:12px;border:1px solid #333;background:#080808;color:#fff;font-size:15px}
+.goldCard .small{color:#222;font-weight:600}
+label{font-size:11px;font-weight:800;display:block;margin-top:12px;color:#FFD700;letter-spacing:1px;text-transform:uppercase}
+input,select{width:100%;padding:14px;margin:6px 0 10px;border-radius:12px;border:1px solid #333;background:#080808;color:#fff;font-size:15px;outline:none}
+input:focus{border-color:#FFD700}
 button{width:100%;background:#FFD700;color:#000;border:none;padding:15px;border-radius:12px;font-weight:900;cursor:pointer;font-size:15px}
+button:active{transform:scale(.98)}
 button.outline{background:transparent;color:#FFD700;border:1px solid #FFD700;margin-top:8px}
+button.dark{background:#000;color:#FFD700;border:1px solid #FFD700;margin-top:8px}
 .tabs{display:flex;gap:8px;margin-bottom:14px}.tabs button{background:#1e1e1e;color:#ccc;border:1px solid #333;padding:11px}
-.tabs button.active{background:#FFD700;color:#000}
+.tabs button.active{background:#FFD700;color:#000;border-color:#FFD700}
 .hidden{display:none}
-#msg{padding:12px;border-radius:12px;font-size:14px;margin-bottom:12px;display:none;background:#FFD700;color:#000;text-align:center;font-weight:900}
+#msg{padding:12px;border-radius:12px;font-size:14px;margin-bottom:12px;display:none;background:#FFD700;color:#000;text-align:center;font-weight:800}
+.quick{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:12px}.quick button{font-size:13px;padding:11px}
 h2{color:#FFD700}
-.tx{border-bottom:1px solid #222;padding:10px 0;display:flex;justify-content:space-between;font-size:14px}
+.tx{border-bottom:1px solid #222;padding:12px 0;display:flex;justify-content:space-between;font-size:14px;gap:10px}
+.warning{background:#141100;border:1px solid #FFD700;padding:13px;border-radius:12px;font-size:13px;line-height:1.6;text-align:center;color:#FFEB99}
+.statRow{display:flex;gap:10px;margin-top:12px}.statRow div{flex:1;background:#1a1a1a;border:1px solid #262626;border-radius:12px;padding:12px;text-align:center}
+.statRow b{color:#FFD700}
+.center{text-align:center}
 </style>
 </head>
 <body>
-<header><div class="logo">👑 KING'S <span>BANK</span></div><div class="badge">GOLD V3</div></header>
+<header><div class="logo">👑 KING'S <span>BANK</span></div><div class="badge">PREMIUM GOLD</div></header>
 <div class="wrap">
+<div class="warning"><b>⚠️ DEMO ONLY:</b> No real money. Do not enter real bank details.</div>
 <div id="msg"></div>
 
 <div class="card" id="authBox">
 <div class="tabs"><button id="tabLogin" class="active" onclick="showTab('login')">Login</button><button id="tabReg" onclick="showTab('register')">Sign Up</button></div>
 <div id="loginForm">
 <h2>Welcome Back, King 👑</h2>
-<p class="small">Demo: demo@kingsbank.ng / 123456</p>
-<label>Email</label><input id="loginEmail" value="demo@kingsbank.ng">
-<label>Password</label><input id="loginPass" type="password" value="123456">
-<button onclick="doLogin()">LOGIN →</button>
+<p class="small">Login to your KING'S Gold Account</p>
+<label>Email</label><input id="loginEmail" placeholder="demo@kingsbank.ng" value="demo@kingsbank.ng">
+
+<label>Password</label><input id="loginPass" type="password" placeholder="••••••••" value="123456">
+<button onclick="doLogin()">LOGIN TO GOLD ACCOUNT →</button>
 <button class="outline" onclick="quickLogin()">Use Demo Account (1 Click)</button>
 </div>
 <div id="regForm" class="hidden">
-<h2>Create Account</h2>
-<p class="small">Get ₦50,000 bonus instantly</p>
-<label>Full Name</label><input id="regName" placeholder="Your name">
+<h2>Create King's Account</h2>
+<p class="small">Join the kingdom. Get ₦50,000 bonus instantly.</p>
+<label>Full Name</label><input id="regName" placeholder="John Doe">
 <label>Email</label><input id="regEmail" placeholder="you@example.com">
 <label>Password</label><input id="regPass" type="password" placeholder="Create password">
-<button onclick="doRegister()">SIGN UP + GET ₦50,000</button>
+<button onclick="doRegister()">SIGN UP + GET ₦50,000 BONUS</button>
 </div>
 </div>
 
 <div id="dash" class="hidden">
 <div class="goldCard">
 <p class="small">KING'S BANK • GOLD CARD</p>
-<p class="small" id="cardName" style="margin-top:10px">DEMO USER</p>
-<p style="font-size:18px;font-weight:900;letter-spacing:2px" id="cardNo">•••• •••• •••• 1234</p>
-<p class="small" style="margin-top:10px">TOTAL BALANCE</p>
-<div class="balance" id="bal">₦100,000.00</div>
+<div class="chip"></div>
+<p class="small" id="cardName">KING'S GOLD</p>
+<p style="font-size:18px;letter-spacing:2px;font-weight:900;margin:6px 0" id="cardNo">•••• •••• •••• 1234</p>
+<p class="small">TOTAL BALANCE</p>
+<div class="balance" id="bal">₦0.00</div>
 <p class="small" id="accInfo"></p>
 </div>
+<div class="statRow"><div><p class="small">Account</p><b id="statAcc">--</b></div><div><p class="small">Status</p><b>⭐ GOLD</b></div><div><p class="small">Transactions</p><b id="statTx">0</b></div></div>
+<div class="card" style="margin-top:14px"><div class="quick"><button onclick="showService('transfer')">💸 Transfer</button><button onclick="showService('airtime')">📱 Airtime</button><button onclick="showService('bill')">🧾 Bills</button></div></div>
 <div class="card">
 <div class="tabs"><button id="tTransfer" class="active" onclick="showService('transfer')">Transfer</button><button id="tAirtime" onclick="showService('airtime')">Airtime</button><button id="tBill" onclick="showService('bill')">Bills</button></div>
-
-<div id="sTransfer"><label>Receiver Account</label><input id="toAcc" placeholder="0123456789"><label>Amount</label><input id="amount" type="number" placeholder="5000"><button onclick="doTransfer()">SEND MONEY →</button></div>
-<div id="sAirtime" class="hidden"><label>Phone</label><input id="airPhone" placeholder="08012345678"><label>Network</label><select id="airNetwork"><option>MTN</option><option>Airtel</option><option>Glo</option><option>9mobile</option></select><label>Amount</label><input id="airAmount" type="number" placeholder="1000"><button onclick="doAirtime()">BUY AIRTIME →</button></div>
-<div id="sBill" class="hidden"><label>Bill</label><select id="billType"><option>Electricity - PHED</option><option>DSTV</option><option>GOTV</option><option>Netflix</option><option>Starlink</option></select><label>Amount</label><input id="billAmount" type="number" placeholder="5000"><button onclick="doBill()">PAY BILL →</button></div>
+<div id="sTransfer"><label>Receiver Account Number</label><input id="toAcc" placeholder="e.g. 0123456789"><label>Amount (₦)</label><input id="amount" type="number" placeholder="5000"><label>Note</label><input id="note" placeholder="e.g. For food"><button onclick="doTransfer()">SEND MONEY →</button></div>
+<div id="sAirtime" class="hidden"><label>Phone Number</label><input id="airPhone" placeholder="0801 234 5678"><label>Network</label><select id="airNetwork"><option>MTN</option><option>Airtel</option><option>Glo</option><option>9mobile</option></select><label>Amount (₦)</label><input id="airAmount" type="number" placeholder="1000"><button onclick="doAirtime()">BUY AIRTIME →</button><p class="small center" style="margin-top:8px">Airtime will deduct from your balance instantly.</p></div>
+<div id="sBill" class="hidden"><label>Bill Type</label><select id="billType"><option>Electricity - PHED</option><option>Electricity - IKEDC</option><option>DSTV Subscription</option><option>GOTV Subscription</option><option>Netflix</option><option>Water Bill</option><option>Internet - Starlink</option></select><label>Amount (₦)</label><input id="billAmount" type="number" placeholder="5000"><button onclick="doBill()">PAY BILL →</button><p class="small center" style="margin-top:8px">Bill payment will deduct from your balance instantly.</p></div>
 </div>
-<div class="card"><h2>Recent Transactions</h2><div id="txList"></div><button onclick="logout()" style="background:#000;color:#FFD700;border:1px solid #FFD700;margin-top:10px">LOGOUT</button></div>
+<div class="card"><h2>Recent Transactions</h2><div id="txList"></div><button class="dark" onclick="logout()">LOGOUT</button></div>
 </div>
 </div>
 
 <script>
-let balance = 100000;
-let myName = "Demo User";
-let myAcc = "0123456789";
-let txs = [{type:"Credit", note:"Welcome Bonus", amount:100000}];
-
+var balance = 100000;
+var myName = "Demo User";
+var myAcc = "0123456789";
+var txs = [{type:"Credit", to:"Welcome Bonus", amount:100000, note:"Account Opening Bonus", date:new Date().toLocaleString()}];
 function showMsg(t){ var m=document.getElementById('msg'); m.style.display='block'; m.innerText=t; setTimeout(function(){m.style.display='none'},4000); }
-function showTab(t){
-  document.getElementById('loginForm').classList.toggle('hidden', t!=='login');
-  document.getElementById('regForm').classList.toggle('hidden', t!=='register');
-  document.getElementById('tabLogin').classList.toggle('active', t==='login');
-  document.getElementById('tabReg').classList.toggle('active', t==='register');
-}
-function showService(s){
-  ['transfer','airtime','bill'].forEach(function(x){
-    document.getElementById('s'+x.charAt(0).toUpperCase()+x.slice(1)).classList.toggle('hidden', x!==s);
-    document.getElementById('t'+x.charAt(0).toUpperCase()+x.slice(1)).classList.toggle('active', x===s);
-  });
-}
-function openDash(){
-  document.getElementById('authBox').classList.add('hidden');
-  document.getElementById('dash').classList.remove('hidden');
-  render();
-}
-function doLogin(){
-  var email = document.getElementById('loginEmail').value.trim().toLowerCase();
-  var pass = document.getElementById('loginPass').value;
-  if(email === "demo@kingsbank.ng" && pass === "123456"){
-    myName = "Demo User"; myAcc = "0123456789"; balance = 100000;
-    openDash(); showMsg("Welcome back, King! 👑");
-  } else {
-    // Any signup user can login with what they typed in signup - if not demo, just login them anyway for demo
-    if(email && pass){
-      myName = email.split('@')[0];
-      openDash(); showMsg("Welcome, " + myName);
-    } else {
-      showMsg("Enter email and password");
-    }
-  }
-}
+function showTab(t){ document.getElementById('loginForm').classList.toggle('hidden', t!=='login'); document.getElementById('regForm').classList.toggle('hidden', t!=='register'); document.getElementById('tabLogin').classList.toggle('active', t==='login'); document.getElementById('tabReg').classList.toggle('active', t==='register'); }
+
+function showService(s){ ['transfer','airtime','bill'].forEach(function(x){ document.getElementById('s'+x.charAt(0).toUpperCase()+x.slice(1)).classList.toggle('hidden', x!==s); document.getElementById('t'+x.charAt(0).toUpperCase()+x.slice(1)).classList.toggle('active', x===s); }); }
+function openDash(){ document.getElementById('authBox').classList.add('hidden'); document.getElementById('dash').classList.remove('hidden'); render(); }
 function quickLogin(){ document.getElementById('loginEmail').value='demo@kingsbank.ng'; document.getElementById('loginPass').value='123456'; doLogin(); }
+function doLogin(){
+  var email=document.getElementById('loginEmail').value.trim();
+  var pass=document.getElementById('loginPass').value;
+  if(!email || !pass){ showMsg('Please enter email and password'); return; }
+  if(email.toLowerCase()==='demo@kingsbank.ng'){ myName='Demo User'; myAcc='0123456789'; balance=100000; txs=[{type:"Credit", to:"Welcome Bonus", amount:100000, note:"Account Opening Bonus", date:new Date().toLocaleString()}]; }
+  else { myName=email.split('@')[0]; }
+  openDash(); showMsg('Welcome back, King! 👑');
+}
 function doRegister(){
-  var name = document.getElementById('regName').value.trim();
-  var email = document.getElementById('regEmail').value.trim();
-  var pass = document.getElementById('regPass').value;
-  if(!name  !email  !pass){ showMsg("Fill all fields"); return; }
-  myName = name; balance = 50000; myAcc = '0' + Math.floor(100000000 + Math.random()*899999999);
-  txs = [{type:"Credit", note:"Sign Up Bonus", amount:50000}];
-  openDash(); showMsg("Account created! ₦50,000 bonus added");
+  var name=document.getElementById('regName').value.trim();
+  var email=document.getElementById('regEmail').value.trim();
+  var pass=document.getElementById('regPass').value;
+  if(!name  !email  !pass){ showMsg('Please fill all fields'); return; }
+  myName=name; balance=50000; myAcc='0'+Math.floor(100000000+Math.random()*899999999);
+  txs=[{type:"Credit", to:"Welcome Bonus", amount:50000, note:"Sign Up Bonus", date:new Date().toLocaleString()}];
+  openDash(); showMsg('Account created! ₦50,000 bonus added 👑');
 }
 function render(){
-  document.getElementById('cardName').innerText = myName.toUpperCase();
-  document.getElementById('cardNo').innerText = '•••• •••• •••• ' + myAcc.slice(-4);
-  document.getElementById('bal').innerText = '₦' + balance.toLocaleString() + '.00';
-
-  document.getElementById('accInfo').innerText = 'Account No: ' + myAcc;
-  var list = document.getElementById('txList'); list.innerHTML = '';
+  document.getElementById('cardName').innerText=myName.toUpperCase();
+  document.getElementById('cardNo').innerText='•••• •••• •••• '+myAcc.slice(-4);
+  document.getElementById('bal').innerText='₦'+balance.toLocaleString()+'.00';
+  document.getElementById('accInfo').innerText='Account No: '+myAcc;
+  document.getElementById('statAcc').innerText=myAcc;
+  document.getElementById('statTx').innerText=txs.length;
+  var list=document.getElementById('txList'); list.innerHTML='';
   txs.slice().reverse().forEach(function(t){
-    list.innerHTML += '<div class="tx"><span>'+t.type+' - '+t.note+'</span><b>₦'+t.amount.toLocaleString()+'</b></div>';
+    var isCredit=t.type==='Credit';
+    list.innerHTML+='<div class="tx"><span><b style="color:#FFD700">'+t.type+'</b> - '+t.note+'<br><small style="color:#888">'+t.to+' • '+t.date+'</small></span><b style="color:'+(isCredit?'#FFD700':'#ff6b6b')+'">'+(isCredit?'+':'-')+'₦'+t.amount.toLocaleString()+'</b></div>';
   });
 }
 function doTransfer(){
-  var to = document.getElementById('toAcc').value.trim();
-  var amt = parseInt(document.getElementById('amount').value);
-  if(!to || !amt){ showMsg("Enter account and amount"); return; }
-  if(amt > balance){ showMsg("Insufficient balance"); return; }
-  balance -= amt; txs.push({type:"Transfer", note:"To "+to, amount:amt}); render(); showMsg("✅ ₦"+amt.toLocaleString()+" sent to "+to);
+  var to=document.getElementById('toAcc').value.trim();
+  var amt=parseInt(document.getElementById('amount').value);
+  var note=document.getElementById('note').value||'Transfer';
+  if(!to || !amt){ showMsg('Enter account number and amount'); return; }
+  if(amt>balance){ showMsg('Insufficient balance!'); return; }
+  balance-=amt; txs.push({type:"Transfer", to:to, amount:amt, note:note, date:new Date().toLocaleString()});
+  render(); showMsg('✅ ₦'+amt.toLocaleString()+' sent to '+to);
 }
 function doAirtime(){
-  var phone = document.getElementById('airPhone').value.trim();
-  var amt = parseInt(document.getElementById('airAmount').value);
-  if(!phone || !amt){ showMsg("Enter phone and amount"); return; }
-  if(amt > balance){ showMsg("Insufficient balance"); return; }
-  balance -= amt; txs.push({type:"Airtime", note:phone, amount:amt}); render(); showMsg("✅ Airtime sent to "+phone);
+  var phone=document.getElementById('airPhone').value.trim();
+  var net=document.getElementById('airNetwork').value;
+  var amt=parseInt(document.getElementById('airAmount').value);
+  if(!phone || !amt){ showMsg('Enter phone and amount'); return; }
+  if(amt>balance){ showMsg('Insufficient balance!'); return; }
+  balance-=amt; txs.push({type:"Airtime", to:net+' - '+phone, amount:amt, note:'Airtime Purchase', date:new Date().toLocaleString()});
+  render(); showMsg('✅ ₦'+amt.toLocaleString()+' '+net+' airtime sent to '+phone);
 }
 function doBill(){
-  var bill = document.getElementById('billType').value;
-  var amt = parseInt(document.getElementById('billAmount').value);
-  if(!amt){ showMsg("Enter amount"); return; }
-  if(amt > balance){ showMsg("Insufficient balance"); return; }
-  balance -= amt; txs.push({type:"Bill", note:bill, amount:amt}); render(); showMsg("✅ "+bill+" paid");
+  var bill=document.getElementById('billType').value;
+  var amt=parseInt(document.getElementById('billAmount').value);
+  if(!amt){ showMsg('Enter amount'); return; }
+  if(amt>balance){ showMsg('Insufficient balance!'); return; }
+
+  balance-=amt; txs.push({type:"Bill", to:bill, amount:amt, note:'Bill Payment', date:new Date().toLocaleString()});
+  render(); showMsg('✅ ₦'+amt.toLocaleString()+' '+bill+' paid');
 }
 function logout(){ document.getElementById('dash').classList.add('hidden'); document.getElementById('authBox').classList.remove('hidden'); }
 </script>
