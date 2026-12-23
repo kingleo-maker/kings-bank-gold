@@ -3,154 +3,159 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KING LEO - Website Developer</title>
+<title>👑 KING'S BANK - Gold</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
-body{background:#0a0a0a;color:#fff}
-a{color:inherit;text-decoration:none}
-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 6%;position:sticky;top:0;background:#0a0a0a;z-index:10;border-bottom:1px solid #222}
-.logo{font-weight:900;font-size:22px;letter-spacing:1px}
-.logo span{color:#f5a623}
-nav div a{margin:0 12px;font-size:14px;opacity:.8}
-.btn{background:linear-gradient(90deg,#f5a623,#ff7a00);color:#000 !important;padding:11px 22px;border-radius:30px;font-weight:800;border:0;cursor:pointer;display:inline-block}
-.btn-outline{background:transparent;color:#fff;border:1px solid #444;padding:11px 22px;border-radius:30px;font-weight:600;cursor:pointer}
-.hero{display:flex;flex-wrap:wrap;align-items:center;gap:30px;padding:60px 6%}
-.hero-text{flex:1;min-width:280px}
-.hero-text h1{font-size:52px;line-height:1}
-.hero-text h1 span{color:#f5a623}
-.hero-text h2{font-size:32px;font-weight:300;font-style:italic;margin:8px 0}
-.hero-text h2 b{color:#f5a623}
-.hero-text p{opacity:.7;line-height:1.6;margin:15px 0 25px;max-width:500px}
-.hero-img{flex:1;min-width:280px;text-align:center}
-.hero-img img{width:100%;max-width:420px;border-radius:50%;border:3px solid #f5a623;box-shadow:0 0 60px #f5a62355}
-.stats{display:flex;gap:30px;margin-top:30px;border-top:1px solid #222;padding-top:20px}
-.stats b{font-size:22px;color:#f5a623;display:block}
-.stats span{font-size:12px;opacity:.6}
-section{padding:60px 6%}
-.section-tag{color:#f5a623;font-size:12px;letter-spacing:3px}
-h2.title{font-size:34px;margin:10px 0 15px}
-h2.title span{color:#f5a623}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:25px}
-.card{background:#151515;border:1px solid #262626;padding:22px;border-radius:16px}
-.card h3{margin-bottom:8px}
-.bar{height:8px;background:#2a2a2a;border-radius:10px;margin-top:12px;overflow:hidden}
-.bar i{display:block;height:100%;background:linear-gradient(90deg,#f5a623,#ff7a00)}
-.project img{width:100%;height:160px;object-fit:cover;border-radius:12px;margin-bottom:12px}
-.tag{display:inline-block;background:#2a1e08;color:#f5a623;font-size:11px;padding:4px 10px;border-radius:20px;margin:4px 4px 0 0}
-.cta{background:linear-gradient(90deg,#1a1205,#2a1a00);border:1px solid #3a2a00;padding:35px;border-radius:20px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
-.contact-box{background:#151515;border:1px solid #262626;padding:25px;border-radius:16px;margin-top:20px;text-align:center}
-.contact-box a{color:#f5a623;font-weight:700;font-size:18px}
-.contact-box a.btn{background:linear-gradient(90deg,#f5a623,#ff7a00);color:#000 !important;font-weight:800;font-size:16px;padding:14px 28px}
-footer{text-align:center;padding:25px;opacity:.5;font-size:13px;border-top:1px solid #222}
-@media(max-width:600px){.hero-text h1{font-size:38px}.hero-text h2{font-size:24px}nav div{display:none}}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#050505;color:#fff}
+header{background:#000;border-bottom:1px solid #FFD700;padding:16px 5%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:900;font-size:21px;color:#FFD700}.logo span{color:#fff}
+.badge{border:1px solid #FFD700;color:#FFD700;padding:5px 12px;border-radius:20px;font-size:11px;font-weight:bold}
+.wrap{max-width:540px;margin:20px auto;padding:0 5% 30px}
+.card{background:#121212;border:1px solid #262626;padding:20px;border-radius:20px;margin-bottom:14px}
+.goldCard{background:linear-gradient(135deg,#FFF27A,#FFD700,#B8860B);color:#000;padding:22px;border-radius:20px;margin-bottom:14px}
+.balance{font-size:36px;font-weight:900}
+.small{color:#999;font-size:13px;line-height:1.5}
+.goldCard .small{color:#222;font-weight:700}
+label{font-size:11px;font-weight:800;display:block;margin-top:12px;color:#FFD700}
+input,select{width:100%;padding:14px;margin:6px 0 10px;border-radius:12px;border:1px solid #333;background:#080808;color:#fff;font-size:15px}
+button{width:100%;background:#FFD700;color:#000;border:none;padding:15px;border-radius:12px;font-weight:900;cursor:pointer;font-size:15px}
+button.outline{background:transparent;color:#FFD700;border:1px solid #FFD700;margin-top:8px}
+.tabs{display:flex;gap:8px;margin-bottom:14px}.tabs button{background:#1e1e1e;color:#ccc;border:1px solid #333;padding:11px}
+.tabs button.active{background:#FFD700;color:#000}
+.hidden{display:none}
+#msg{padding:12px;border-radius:12px;font-size:14px;margin-bottom:12px;display:none;background:#FFD700;color:#000;text-align:center;font-weight:900}
+h2{color:#FFD700}
+.tx{border-bottom:1px solid #222;padding:10px 0;display:flex;justify-content:space-between;font-size:14px}
 </style>
 </head>
 <body>
+<header><div class="logo">👑 KING'S <span>BANK</span></div><div class="badge">GOLD V3</div></header>
+<div class="wrap">
+<div id="msg"></div>
 
-<nav>
-  <div class="logo">👑 KING <span>LEO</span></div>
-  <div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
-  <button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Let's Talk →</button>
-</nav>
-
-<div class="hero">
-  <div class="hero-text">
-    <p style="color:#f5a623;letter-spacing:3px;font-size:12px">— HELLO, I'M</p>
-    <h1>KING <span>LEO</span></h1>
-    <h2>Website <b>Developer</b></h2>
-    <p>I craft modern, responsive and high-performance web experiences that blend clean code, stunning design and real business impact.</p>
-
-
-    <button class="btn" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">View My Work →</button>
-    <button class="btn-outline" style="margin-left:10px">Download CV</button>
-    <div class="stats">
-      <div><b>2+</b><span>Live Projects</span></div>
-      <div><b>6+</b><span>Technologies</span></div>
-      <div><b>100%</b><span>Commitment</span></div>
-    </div>
-  </div>
-  <div class="hero-img">
-    <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=800&q=80" alt="King Leo Lion">
-  </div>
+<div class="card" id="authBox">
+<div class="tabs"><button id="tabLogin" class="active" onclick="showTab('login')">Login</button><button id="tabReg" onclick="showTab('register')">Sign Up</button></div>
+<div id="loginForm">
+<h2>Welcome Back, King 👑</h2>
+<p class="small">Demo: demo@kingsbank.ng / 123456</p>
+<label>Email</label><input id="loginEmail" value="demo@kingsbank.ng">
+<label>Password</label><input id="loginPass" type="password" value="123456">
+<button onclick="doLogin()">LOGIN →</button>
+<button class="outline" onclick="quickLogin()">Use Demo Account (1 Click)</button>
+</div>
+<div id="regForm" class="hidden">
+<h2>Create Account</h2>
+<p class="small">Get ₦50,000 bonus instantly</p>
+<label>Full Name</label><input id="regName" placeholder="Your name">
+<label>Email</label><input id="regEmail" placeholder="you@example.com">
+<label>Password</label><input id="regPass" type="password" placeholder="Create password">
+<button onclick="doRegister()">SIGN UP + GET ₦50,000</button>
+</div>
 </div>
 
-<section id="about">
-  <p class="section-tag">— ABOUT ME</p>
-  <h2 class="title">Turning Ideas Into <span>Digital Experiences</span></h2>
-  <p style="opacity:.7;max-width:650px;line-height:1.7">I'm Leo, a passionate Frontend Developer focused on building clean, scalable and user-centered interfaces. I love transforming complex problems into elegant, intuitive and pixel-perfect websites.</p>
-  <div class="grid">
-    <div class="card"><h3>📍 Location</h3><p style="opacity:.7">Lagos, Nigeria / Remote Worldwide</p></div>
-    <div class="card"><h3>💻 Focus</h3><p style="opacity:.7">UI Development & UX</p></div>
-    <div class="card"><h3>✅ Freelance</h3><p style="opacity:.7">Available for Work</p></div>
-  </div>
-</section>
-
-<section id="skills">
-  <p class="section-tag">— MY SKILLS</p>
-  <h2 class="title">Technologies I <span>Work With</span></h2>
-  <div class="grid">
-    <div class="card"><h3>HTML5 - 95%</h3><div class="bar"><i style="width:95%"></i></div></div>
-    <div class="card"><h3>CSS3 - 92%</h3><div class="bar"><i style="width:92%"></i></div></div>
-    <div class="card"><h3>JavaScript - 88%</h3><div class="bar"><i style="width:88%"></i></div></div>
-    <div class="card"><h3>React - 85%</h3><div class="bar"><i style="width:85%"></i></div></div>
-    <div class="card"><h3>Tailwind CSS - 90%</h3><div class="bar"><i style="width:90%"></i></div></div>
-    <div class="card"><h3>Figma - 80%</h3><div class="bar"><i style="width:80%"></i></div></div>
-  </div>
-</section>
-
-<section id="projects">
-  <p class="section-tag">— FEATURED PROJECTS</p>
-  <h2 class="title">My Latest <span>Work</span></h2>
-  <p style="opacity:.7;max-width:600px;line-height:1.6;margin-top:5px">I focus on building real, working products — not just designs. Check out my live projects below.</p>
-  <div class="grid">
-    <div class="card project" style="border:1px solid #f5a623;max-width:520px">
-      <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80" alt="Crystal Forex">
-      <h3>💎 Crystal Forex</h3>
-      <p style="opacity:.7;font-size:14px;line-height:1.6">Modern forex trading platform with live charts, dashboard & clean UI. Built for traders to track markets, learn and grow with confidence.</p>
-      <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Fintech</span>
-      <br><br>
-      <a href="https://kingleo-maker.github.io/crystal-forex/" target="_blank" style="color:#f5a623;font-weight:700;font-size:14px">View Live Project →</a>
-    </div>
-    <div class="card project" style="border:1px solid #f5a623;max-width:520px">
-      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80" alt="FreshBite">
-      <h3>🍔 Healthy Take In - FreshBite</h3>
-      <p style="opacity:.7;font-size:14px;line-height:1.6">Food ordering website with cart + WhatsApp checkout. Burger, small chops, salad & fries. Order in 2 clicks.</p>
-      <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">E-commerce</span>
-      <br><br>
-      <a href="https://kingleo-maker.github.io/healthy-take-in/" target="_blank" style="color:#f5a623;font-weight:700;font-size:14px">View Live Project →</a>
-  </div>
-       <div class="card project" style="border:1px solid #f5a623;max-width:520px">
-      <img src="https:logo.jpg" alt="King Leo HOMES">
-      <h3>👑 King Leo Homes</h3>
-      <p style="opacity:.7;font-size:14px;line-height:1.6">Real estate website for GRA, Lekki, Ikoyi. Verified listings, property search, and free inspection booking.</p>
-      <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Fintech</span>
-      <br><br>
-      <a href="https://kingleo-maker.github.io/king-leo-homes/" target="_blank" style="color:#f5a623;font-weight:700;font-size:14px">View Live Project →</a>
+<div id="dash" class="hidden">
+<div class="goldCard">
+<p class="small">KING'S BANK • GOLD CARD</p>
+<p class="small" id="cardName" style="margin-top:10px">DEMO USER</p>
+<p style="font-size:18px;font-weight:900;letter-spacing:2px" id="cardNo">•••• •••• •••• 1234</p>
+<p class="small" style="margin-top:10px">TOTAL BALANCE</p>
+<div class="balance" id="bal">₦100,000.00</div>
+<p class="small" id="accInfo"></p>
 </div>
-      <div class="card project" style="border:1px solid #f5a623;max-width:520px">
-        <img src="https:logo.jpg" alt="King's bank">
-  <h3>👑 King's Bank - Gold V2</h3>
-  <p style="opacity:.7;font-size:14px;line-height:1.6">Premium Gold Banking. Gold ATM Card, Sign Up ₦50,000 bonus, Transfer, Airtime & Bills Demo: demo@kingsbank.ng / 123456</p>
-  <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Fintech</span>
-  <br><br>
-  <a href="https://kingleo-maker.github.io/kings-bank-gold/" target="_blank" style="color:#f5a623;font-weight:700;font-size:14px">View Live Project →</a>
-  </div>
-    </section>
+<div class="card">
+<div class="tabs"><button id="tTransfer" class="active" onclick="showService('transfer')">Transfer</button><button id="tAirtime" onclick="showService('airtime')">Airtime</button><button id="tBill" onclick="showService('bill')">Bills</button></div>
 
-    <section id="contact">
-  <p class="section-tag">— CONTACT</p>
-  <h2 class="title">Have a <span>project</span> in mind?</h2>
-  <p style="opacity:.7;margin-top:8px;max-width:600px;line-height:1.6">Let's work together to bring your idea to life. Email me directly or chat me on WhatsApp — I reply fast.</p>
-  <div class="contact-box">
-    <p style="opacity:.6;font-size:13px;letter-spacing:2px">📧 EMAIL ME</p>
-    <a href="mailto:kingdaleo.dev@gmail.com">kingdaleo.dev@gmail.com</a>
-    <br><br>
-    <a href="mailto:kingdaleo.dev@gmail.com?subject=Hello%20King%20Leo!%20I%20want%20a%20website" class="btn">Send Email →</a>
-    <a href="https://wa.me/2349068412031?text=Hello%20King%20Leo!%20I%20want%20a%20website" target="_blank" class="btn-outline" style="margin-left:10px;display:inline-block">WhatsApp Me →</a>
-  </div>
-</section>
+<div id="sTransfer"><label>Receiver Account</label><input id="toAcc" placeholder="0123456789"><label>Amount</label><input id="amount" type="number" placeholder="5000"><button onclick="doTransfer()">SEND MONEY →</button></div>
+<div id="sAirtime" class="hidden"><label>Phone</label><input id="airPhone" placeholder="08012345678"><label>Network</label><select id="airNetwork"><option>MTN</option><option>Airtel</option><option>Glo</option><option>9mobile</option></select><label>Amount</label><input id="airAmount" type="number" placeholder="1000"><button onclick="doAirtime()">BUY AIRTIME →</button></div>
+<div id="sBill" class="hidden"><label>Bill</label><select id="billType"><option>Electricity - PHED</option><option>DSTV</option><option>GOTV</option><option>Netflix</option><option>Starlink</option></select><label>Amount</label><input id="billAmount" type="number" placeholder="5000"><button onclick="doBill()">PAY BILL →</button></div>
+</div>
+<div class="card"><h2>Recent Transactions</h2><div id="txList"></div><button onclick="logout()" style="background:#000;color:#FFD700;border:1px solid #FFD700;margin-top:10px">LOGOUT</button></div>
+</div>
+</div>
 
-<footer>© 2026 King Leo • kingdaleo.dev@gmail.com • Crafted with passion and clean code.</footer>
+<script>
+let balance = 100000;
+let myName = "Demo User";
+let myAcc = "0123456789";
+let txs = [{type:"Credit", note:"Welcome Bonus", amount:100000}];
+
+function showMsg(t){ var m=document.getElementById('msg'); m.style.display='block'; m.innerText=t; setTimeout(function(){m.style.display='none'},4000); }
+function showTab(t){
+  document.getElementById('loginForm').classList.toggle('hidden', t!=='login');
+  document.getElementById('regForm').classList.toggle('hidden', t!=='register');
+  document.getElementById('tabLogin').classList.toggle('active', t==='login');
+  document.getElementById('tabReg').classList.toggle('active', t==='register');
+}
+function showService(s){
+  ['transfer','airtime','bill'].forEach(function(x){
+    document.getElementById('s'+x.charAt(0).toUpperCase()+x.slice(1)).classList.toggle('hidden', x!==s);
+    document.getElementById('t'+x.charAt(0).toUpperCase()+x.slice(1)).classList.toggle('active', x===s);
+  });
+}
+function openDash(){
+  document.getElementById('authBox').classList.add('hidden');
+  document.getElementById('dash').classList.remove('hidden');
+  render();
+}
+function doLogin(){
+  var email = document.getElementById('loginEmail').value.trim().toLowerCase();
+  var pass = document.getElementById('loginPass').value;
+  if(email === "demo@kingsbank.ng" && pass === "123456"){
+    myName = "Demo User"; myAcc = "0123456789"; balance = 100000;
+    openDash(); showMsg("Welcome back, King! 👑");
+  } else {
+    // Any signup user can login with what they typed in signup - if not demo, just login them anyway for demo
+    if(email && pass){
+      myName = email.split('@')[0];
+      openDash(); showMsg("Welcome, " + myName);
+    } else {
+      showMsg("Enter email and password");
+    }
+  }
+}
+function quickLogin(){ document.getElementById('loginEmail').value='demo@kingsbank.ng'; document.getElementById('loginPass').value='123456'; doLogin(); }
+function doRegister(){
+  var name = document.getElementById('regName').value.trim();
+  var email = document.getElementById('regEmail').value.trim();
+  var pass = document.getElementById('regPass').value;
+  if(!name  !email  !pass){ showMsg("Fill all fields"); return; }
+  myName = name; balance = 50000; myAcc = '0' + Math.floor(100000000 + Math.random()*899999999);
+  txs = [{type:"Credit", note:"Sign Up Bonus", amount:50000}];
+  openDash(); showMsg("Account created! ₦50,000 bonus added");
+}
+function render(){
+  document.getElementById('cardName').innerText = myName.toUpperCase();
+  document.getElementById('cardNo').innerText = '•••• •••• •••• ' + myAcc.slice(-4);
+  document.getElementById('bal').innerText = '₦' + balance.toLocaleString() + '.00';
+
+  document.getElementById('accInfo').innerText = 'Account No: ' + myAcc;
+  var list = document.getElementById('txList'); list.innerHTML = '';
+  txs.slice().reverse().forEach(function(t){
+    list.innerHTML += '<div class="tx"><span>'+t.type+' - '+t.note+'</span><b>₦'+t.amount.toLocaleString()+'</b></div>';
+  });
+}
+function doTransfer(){
+  var to = document.getElementById('toAcc').value.trim();
+  var amt = parseInt(document.getElementById('amount').value);
+  if(!to || !amt){ showMsg("Enter account and amount"); return; }
+  if(amt > balance){ showMsg("Insufficient balance"); return; }
+  balance -= amt; txs.push({type:"Transfer", note:"To "+to, amount:amt}); render(); showMsg("✅ ₦"+amt.toLocaleString()+" sent to "+to);
+}
+function doAirtime(){
+  var phone = document.getElementById('airPhone').value.trim();
+  var amt = parseInt(document.getElementById('airAmount').value);
+  if(!phone || !amt){ showMsg("Enter phone and amount"); return; }
+  if(amt > balance){ showMsg("Insufficient balance"); return; }
+  balance -= amt; txs.push({type:"Airtime", note:phone, amount:amt}); render(); showMsg("✅ Airtime sent to "+phone);
+}
+function doBill(){
+  var bill = document.getElementById('billType').value;
+  var amt = parseInt(document.getElementById('billAmount').value);
+  if(!amt){ showMsg("Enter amount"); return; }
+  if(amt > balance){ showMsg("Insufficient balance"); return; }
+  balance -= amt; txs.push({type:"Bill", note:bill, amount:amt}); render(); showMsg("✅ "+bill+" paid");
+}
+function logout(){ document.getElementById('dash').classList.add('hidden'); document.getElementById('authBox').classList.remove('hidden'); }
+</script>
 </body>
 </html>
-    
